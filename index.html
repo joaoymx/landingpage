@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Vozes na Escola</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Vozes na Escola</h1>
+    <p>Projeto de Extensão - Ética, Democracia e Cidadania</p>
+</header>
+
+<nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#objetivo">Objetivo</a>
+    <a href="#metodologia">Metodologia</a>
+    <a href="#grafico">Resultados</a>
+</nav>
+
+<section id="sobre">
+    <h2>Sobre o Projeto</h2>
+    <p>
+        O projeto de extensão "Vozes na Escola" tem como finalidade aproximar a universidade da comunidade escolar,
+        promovendo o acesso à informação e o fortalecimento da cidadania entre estudantes do ensino médio.
+    </p>
+
+    <p>
+        A iniciativa surge diante da necessidade de conscientizar os alunos sobre seus direitos educacionais,
+        especialmente no que se refere ao acesso ao ensino superior, uma vez que muitos estudantes ainda possuem
+        conhecimento limitado sobre as oportunidades disponíveis.
+    </p>
+
+    <p>
+        Por meio de ações educativas, o projeto busca estimular o pensamento crítico, a autonomia e o interesse
+        pela continuidade dos estudos, contribuindo para a formação de cidadãos mais conscientes e preparados
+        para o futuro acadêmico e profissional.
+    </p>
+</section>
+
+<section id="objetivo">
+    <h2>Objetivo</h2>
+
+    <p>
+        O objetivo geral do projeto é promover a conscientização de estudantes do ensino médio acerca de seus direitos
+        educacionais, com ênfase nas formas de acesso ao ensino superior, como ENEM, PROUNI, FIES e o sistema de cotas.
+    </p>
+
+    <p>
+        Entre os objetivos específicos, destacam-se:
+    </p>
+
+    <ul>
+        <li>Identificar o nível de conhecimento prévio dos estudantes sobre o ensino superior;</li>
+        <li>Apresentar informações claras sobre programas de acesso à universidade;</li>
+        <li>Desenvolver atividades interativas que facilitem a compreensão dos conteúdos;</li>
+        <li>Incentivar os alunos a continuarem seus estudos após o ensino médio;</li>
+        <li>Estimular a reflexão sobre cidadania e direitos educacionais.</li>
+    </ul>
+</section>
+
+<section id="metodologia">
+    <h2>Metodologia</h2>
+
+    <p>
+        A metodologia adotada no projeto caracteriza-se como uma abordagem qualitativa, com foco na compreensão
+        do nível de conhecimento dos estudantes sobre seus direitos educacionais e no impacto de ações educativas.
+    </p>
+
+    <p>
+        Inicialmente, foi aplicado um questionário com o objetivo de avaliar o conhecimento prévio dos alunos
+        sobre o acesso ao ensino superior e programas educacionais disponíveis.
+    </p>
+
+    <p>
+        Em seguida, foram realizadas palestras explicativas abordando temas como cidadania, direitos educacionais
+        e oportunidades acadêmicas, utilizando recursos como apresentações em slides e projetor.
+    </p>
+
+    <p>
+        Após as palestras, foram desenvolvidas dinâmicas interativas com os alunos, com o intuito de reforçar o
+        conteúdo apresentado e avaliar a compreensão dos participantes de forma prática e participativa.
+    </p>
+
+    <p>
+        Os dados coletados foram analisados de forma qualitativa, considerando a participação dos estudantes,
+        suas respostas e o nível de engajamento nas atividades propostas.
+    </p>
+</section>
+
+<section id="grafico">
+    <h2>Resultados da Pesquisa</h2>
+    <canvas id="chart" width="100" height="200"></canvas>
+</section>
+
+<section id="swot">
+    <h2>Análise SWOT</h2>
+
+    <div class="swot-container">
+        <div class="swot-box" onclick="mostrarSWOT('forcas')">Forças</div>
+        <div class="swot-box" onclick="mostrarSWOT('fraquezas')">Fraquezas</div>
+        <div class="swot-box" onclick="mostrarSWOT('oportunidades')">Oportunidades</div>
+        <div class="swot-box" onclick="mostrarSWOT('ameacas')">Ameaças</div>
+    </div>
+
+    <div id="swot-content">
+        <p>Clique em um item para ver os detalhes</p>
+    </div>
+</section>
+	   
+
+<footer>
+    <p>Projeto acadêmico - UNEX | Itabuna-BA</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
